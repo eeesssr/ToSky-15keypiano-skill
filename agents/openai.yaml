@@ -1,4 +1,4 @@
 interface:
-  display_name: "15 键钢琴改编"
+  display_name: "ToSky-15keypiano-skill"
   short_description: "从歌曲录音逐句编配单轨钢琴 MIDI，生成原曲与钢琴左右耳对比试听"
-  default_prompt: "请用 $arrange-15-key-piano 把这首歌完整改编成 15 键单轨钢琴 MIDI，附纯钢琴和左原曲右钢琴试听。"
+  default_prompt: "请用 $tosky-15keypiano-skill 把这首歌完整改编成 15 键单轨钢琴 MIDI，附纯钢琴和左原曲右钢琴试听。"

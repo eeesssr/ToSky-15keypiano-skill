@@ -28,20 +28,22 @@
 
 ### 1. 安装 Skill
 
-下载 ZIP 并解压。把包含 `SKILL.md` 的那层文件夹改名为 `arrange-15-key-piano`，放进用户目录的 `.agents/skills/`。也可以直接用 Git 安装，二选一。
+两种安装方式任选一种。使用 Git 时，下面的命令会直接创建安装目录。
 
-**Windows PowerShell、macOS 或 Linux**
+**Git 安装**（Windows PowerShell、macOS 或 Linux）
 
 ```bash
-git clone https://github.com/eeesssr/ToSky-15keypiano-skill.git "$HOME/.agents/skills/arrange-15-key-piano"
+git clone https://github.com/eeesssr/ToSky-15keypiano-skill.git "$HOME/.agents/skills/tosky-15keypiano-skill"
 ```
+
+**ZIP 安装**　[下载源码 ZIP](https://github.com/eeesssr/ToSky-15keypiano-skill/archive/refs/heads/main.zip)，把压缩包内 `ToSky-15keypiano-skill-main/` 里面的全部内容解压到用户目录下的 `.agents/skills/tosky-15keypiano-skill/`。确认 `SKILL.md` 直接位于该目录下。
 
 ### 2. 准备运行环境
 
 建议使用 Python 3.11 或 3.12。先安装带 `libmp3lame` 和 `ebur128` 的 FFmpeg，确保终端能找到 `ffmpeg`。在运行 Skill 的 Python 环境中执行以下命令。
 
 ```sh
-cd "$HOME/.agents/skills/arrange-15-key-piano"
+cd "$HOME/.agents/skills/tosky-15keypiano-skill"
 python -m pip install -r scripts/requirements.txt
 ffmpeg -version
 python scripts/smoke.py
@@ -53,10 +55,10 @@ python scripts/smoke.py
 
 ### 3. 附上歌曲，发出请求
 
-在 Codex 中新开会话，选择 **GPT6.3Astra**，附上音频或给出本地路径。仓库名是 `ToSky-15keypiano-skill`，调用名沿用 `$arrange-15-key-piano`。
+在 Codex 中新开会话，选择 **GPT6.3Astra**，附上音频或给出本地路径。在技能列表里选择 `ToSky-15keypiano-skill`，也可以直接输入下面的请求。
 
 ```text
-请用 $arrange-15-key-piano 把这首歌完整改编成光遇 15 键单轨钢琴 MIDI。
+请用 $tosky-15keypiano-skill 把这首歌完整改编成光遇 15 键单轨钢琴 MIDI。
 保留前奏、间奏和尾奏里的标志性旋律，主歌伴奏轻一点，副歌允许复音。
 请给我 MIDI、纯钢琴试听和左耳原曲右耳钢琴的对比试听。
 ```
