@@ -9,6 +9,14 @@
 
 [下载 ZIP](https://github.com/eeesssr/ToSky-15keypiano-skill/archive/refs/heads/main.zip) · [编配指南](references/arrange.md) · [运行与排错](references/run.md) · [在线转光遇琴谱](https://eeesssr.github.io/muscriptor2sky/)
 
+## 效果展示
+
+[![点击前往哔哩哔哩观看《东京不太热》光遇 15 键演奏](demo/cover.jpg)](https://www.bilibili.com/video/BV1JSUAzjEgT/)
+
+**[▶ 【光遇弹琴】东京不太热-6.3Astra编曲](https://www.bilibili.com/video/BV1JSUAzjEgT/)** · 07:35 · [打开 B 站播放器](https://player.bilibili.com/player.html?isOutside=true&aid=117787666159052&bvid=BV1JSUAzjEgT&cid=44460345936&p=1&autoplay=0)
+
+点击封面在 B 站观看。下载仓库后，也可以用浏览器打开 `demo/index.html` 在线观看。
+
 ## 它在转谱流程中的位置
 
 本项目和 [muscriptor2sky-skill](https://github.com/eeesssr/muscriptor2sky-skill) 都是 **muscriptor2sky 的上游**。根据手里的素材和想要的成品选一条路线即可。
